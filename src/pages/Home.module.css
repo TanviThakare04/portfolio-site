@@ -1,0 +1,107 @@
+.home {
+  min-height: 90vh;
+  background: #f5f3ff;
+  padding: 60px 8%;
+}
+
+.hero {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+  padding: 60px 0;
+}
+
+.greeting {
+  color: #7c3aed;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #17172b;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #7c3aed;
+}
+
+.hero h2 {
+  font-size: 25px;
+  color: #555;
+}
+
+.description {
+  color: #666;
+  font-size: 17px;
+  line-height: 1.8;
+  margin: 25px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.primaryBtn {
+  background: #7c3aed;
+  color: white;
+}
+
+.secondaryBtn {
+  border: 2px solid #7c3aed;
+  color: #7c3aed;
+}
+
+.primaryBtn:hover {
+  background: #5b21b6;
+}
+
+.secondaryBtn:hover {
+  background: #7c3aed;
+  color: white;
+}
+
+.skills {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.skills h2 {
+  color: #17172b;
+  margin-bottom: 25px;
+}
+
+.skillList {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.skillList span {
+  background: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  color: #7c3aed;
+  font-weight: bold;
+  box-shadow: 0 3px 10px #ddd;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+}
